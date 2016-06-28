@@ -18,8 +18,7 @@
 
 **Dữ liệu cho từng trang (```/content/*.md```)**: là 1 file gồm 2 phần front-matter và markdown format
 
-  - **front-matter** nằm phần đầu trong của file bắt đầu bằng ```---json``` và kết thúc 
-    ```---```
+  - **front-matter** nằm phần đầu trong của file bắt đầu bằng ```---json``` và kết thúc ```---```
     - bên trong là json format có 2 giá trị mặc định
       ```
       {
