@@ -1,4 +1,4 @@
-### EasyWebHub có hai phần chính 
+### Website EasyWebHub có hai phần chính 
   
   1. **Content** files: chứa thông tin, dữ liệu của website
     - Cho phép thêm mới, sửa đổi dữ liệu đang có, ưu tiên cho Content Admin sử dụng
