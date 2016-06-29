@@ -1,5 +1,3 @@
-### EasyWebHub: Tổng hợp công việc cần thực hiện
-
 #### Xây dựng Website mẫu:
  1. Lấy các dự án trước đây là website mẫu:
    - Chậu thủy tinh (@thinh)
