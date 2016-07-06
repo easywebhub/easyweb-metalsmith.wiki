@@ -10,3 +10,4 @@ Các bước thực hiện
 
 #### 3. Copy dữ liệu vào /content/metadata
  - copy ```/content/listItem.json``` vào thư mục ```/content/metadata``` và đổi biến handlebar  {{listItem}} 
+ - tạo dữ liệu ```/content/metadata/trieu-chung-benh.json```
